@@ -1,0 +1,5 @@
+{
+  "name": "G-Maps Category Extractor",
+  "description": "AI-powered tool to extract hierarchical Google Maps business categories from client requirements.",
+  "requestFramePermissions": []
+}
